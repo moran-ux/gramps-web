@@ -1,0 +1,6 @@
+<body><pre id=o></pre><script>
+localStorage.setItem('access_token','eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJkZW1vLXVzZXItaWQiLCJ0cmVlIjoiZGVtby10cmVlIiwiZnJlc2giOnRydWUsImV4cCI6NDEwMjQ0NDgwMCwiaWF0IjoxNzk2ODYwMDAwLCJwZXJtaXNzaW9ucyI6WyJWaWV3UHJpdmF0ZSJdfQ.');localStorage.setItem('access_token_expires','4102444800000');localStorage.setItem('refresh_token','x');
+const f=document.createElement('iframe');f.style.width='1300px';f.style.height='800px';f.src='/';document.body.appendChild(f);
+function deep(n,d){let t='';if(n.shadowRoot)t+=deep(n.shadowRoot,d);for(const c of n.childNodes){if(c.nodeType===3)t+=c.data.trim()+' ';else if(c.nodeType===1)t+=deep(c,d)}return t}
+setTimeout(()=>{const d=f.contentDocument;document.getElementById('o').textContent='DEEP:'+deep(d.body,0).replace(/\s+/g,' ').slice(0,1500)+' || BODYRECT '+d.body.getBoundingClientRect().height},12000)
+</script></body>
